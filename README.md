@@ -132,6 +132,7 @@
 | [0031-next-permutation](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0042-trapping-rain-water) |
 | [0234-palindrome-linked-list](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0234-palindrome-linked-list) |
+| [0295-find-median-from-data-stream](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0295-find-median-from-data-stream) |
 | [0349-intersection-of-two-arrays](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0917-reverse-only-letters](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0917-reverse-only-letters) |
@@ -195,6 +196,7 @@
 | [0023-merge-k-sorted-lists](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0023-merge-k-sorted-lists) |
 | [0239-sliding-window-maximum](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0239-sliding-window-maximum) |
 | [0264-ugly-number-ii](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0264-ugly-number-ii) |
+| [0295-find-median-from-data-stream](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0295-find-median-from-data-stream) |
 | [0743-network-delay-time](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0743-network-delay-time) |
 | [1046-last-stone-weight](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/1046-last-stone-weight) |
 ## Monotonic Queue
@@ -227,6 +229,7 @@
 |  |
 | ------- |
 | [0047-permutations-ii](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0047-permutations-ii) |
+| [0295-find-median-from-data-stream](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0295-find-median-from-data-stream) |
 | [0349-intersection-of-two-arrays](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -528,4 +531,12 @@
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0204-count-primes) |
+## Design
+|  |
+| ------- |
+| [0295-find-median-from-data-stream](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0295-find-median-from-data-stream) |
+## Data Stream
+|  |
+| ------- |
+| [0295-find-median-from-data-stream](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0295-find-median-from-data-stream) |
 <!---LeetCode Topics End-->
