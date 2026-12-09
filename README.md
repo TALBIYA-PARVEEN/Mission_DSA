@@ -24,6 +24,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0130-surrounded-regions) |
+| [0204-count-primes](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0204-count-primes) |
 | [0216-combination-sum-iii](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0216-combination-sum-iii) |
 | [0239-sliding-window-maximum](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0239-sliding-window-maximum) |
 | [0322-coin-change](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0322-coin-change) |
@@ -75,6 +76,7 @@
 | [0048-rotate-image](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0050-powx-n) |
 | [0070-climbing-stairs](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0070-climbing-stairs) |
+| [0204-count-primes](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0204-count-primes) |
 | [0264-ugly-number-ii](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0264-ugly-number-ii) |
 | [0279-perfect-squares](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0279-perfect-squares) |
 | [1922-count-good-numbers](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/1922-count-good-numbers) |
@@ -122,6 +124,7 @@
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0204-count-primes) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Two Pointers
 |  |
@@ -509,4 +512,20 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0023-merge-k-sorted-lists) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
