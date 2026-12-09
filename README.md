@@ -28,6 +28,7 @@
 | [0216-combination-sum-iii](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0216-combination-sum-iii) |
 | [0239-sliding-window-maximum](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0239-sliding-window-maximum) |
 | [0322-coin-change](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0322-coin-change) |
+| [0347-top-k-frequent-elements](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0416-partition-equal-subset-sum](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0416-partition-equal-subset-sum) |
@@ -61,6 +62,7 @@
 | [0053-maximum-subarray](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0053-maximum-subarray) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0347-top-k-frequent-elements](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0347-top-k-frequent-elements) |
 ## Greedy
 |  |
 | ------- |
@@ -197,6 +199,7 @@
 | [0239-sliding-window-maximum](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0239-sliding-window-maximum) |
 | [0264-ugly-number-ii](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0264-ugly-number-ii) |
 | [0295-find-median-from-data-stream](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0295-find-median-from-data-stream) |
+| [0347-top-k-frequent-elements](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0347-top-k-frequent-elements) |
 | [0743-network-delay-time](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0743-network-delay-time) |
 | [1046-last-stone-weight](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/1046-last-stone-weight) |
 ## Monotonic Queue
@@ -212,6 +215,7 @@
 | [0127-word-ladder](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0127-word-ladder) |
 | [0128-longest-consecutive-sequence](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0264-ugly-number-ii](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0264-ugly-number-ii) |
+| [0347-top-k-frequent-elements](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -230,6 +234,7 @@
 | ------- |
 | [0047-permutations-ii](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0047-permutations-ii) |
 | [0295-find-median-from-data-stream](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0295-find-median-from-data-stream) |
+| [0347-top-k-frequent-elements](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -466,6 +471,7 @@
 ## Counting
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0347-top-k-frequent-elements) |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
 ## Longest Common Subsequence
 |  |
@@ -539,4 +545,12 @@
 |  |
 | ------- |
 | [0295-find-median-from-data-stream](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0295-find-median-from-data-stream) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
