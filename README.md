@@ -75,6 +75,7 @@
 | [0048-rotate-image](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0050-powx-n) |
 | [0070-climbing-stairs](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0070-climbing-stairs) |
+| [0264-ugly-number-ii](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0264-ugly-number-ii) |
 | [0279-perfect-squares](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0279-perfect-squares) |
 | [1922-count-good-numbers](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/1922-count-good-numbers) |
 | [2600-k-items-with-the-maximum-sum](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/2600-k-items-with-the-maximum-sum) |
@@ -142,6 +143,7 @@
 | [0070-climbing-stairs](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0264-ugly-number-ii](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0264-ugly-number-ii) |
 | [0279-perfect-squares](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0416-partition-equal-subset-sum) |
@@ -189,6 +191,7 @@
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0023-merge-k-sorted-lists) |
 | [0239-sliding-window-maximum](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0239-sliding-window-maximum) |
+| [0264-ugly-number-ii](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0264-ugly-number-ii) |
 | [0743-network-delay-time](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0743-network-delay-time) |
 | [1046-last-stone-weight](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/1046-last-stone-weight) |
 ## Monotonic Queue
@@ -203,6 +206,7 @@
 | [0126-word-ladder-ii](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0127-word-ladder) |
 | [0128-longest-consecutive-sequence](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0128-longest-consecutive-sequence) |
+| [0264-ugly-number-ii](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0264-ugly-number-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0442-find-all-duplicates-in-an-array) |
