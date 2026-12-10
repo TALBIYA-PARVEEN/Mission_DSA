@@ -85,6 +85,7 @@
 | [1922-count-good-numbers](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/1922-count-good-numbers) |
 | [2600-k-items-with-the-maximum-sum](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/2600-k-items-with-the-maximum-sum) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/3348-smallest-divisible-digit-product-ii) |
+| [3360-stone-removal-game](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/3360-stone-removal-game) |
 ## String
 |  |
 | ------- |
@@ -423,6 +424,7 @@
 | [0054-spiral-matrix](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0054-spiral-matrix) |
 | [0657-robot-return-to-origin](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0657-robot-return-to-origin) |
 | [2295-replace-elements-in-an-array](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/2295-replace-elements-in-an-array) |
+| [3360-stone-removal-game](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/3360-stone-removal-game) |
 ## String Matching
 |  |
 | ------- |
