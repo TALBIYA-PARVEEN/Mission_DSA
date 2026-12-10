@@ -494,6 +494,7 @@
 | ------- |
 | [0207-course-schedule](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0207-course-schedule) |
 | [0743-network-delay-time](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0743-network-delay-time) |
+| [2076-process-restricted-friend-requests](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/2076-process-restricted-friend-requests) |
 ## Topological Sort
 |  |
 | ------- |
@@ -517,6 +518,7 @@
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0130-surrounded-regions) |
+| [2076-process-restricted-friend-requests](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/2076-process-restricted-friend-requests) |
 ## Shortest Path
 |  |
 | ------- |
