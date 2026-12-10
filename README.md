@@ -41,6 +41,7 @@
 | [0994-rotting-oranges](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0994-rotting-oranges) |
 | [1046-last-stone-weight](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/1046-last-stone-weight) |
 | [1386-cinema-seat-allocation](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/1386-cinema-seat-allocation) |
+| [2295-replace-elements-in-an-array](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/2301-match-substring-after-replacement) |
 | [2496-maximum-value-of-a-string-in-an-array](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/2496-maximum-value-of-a-string-in-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -224,6 +225,7 @@
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
 | [1386-cinema-seat-allocation](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/1386-cinema-seat-allocation) |
 | [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/1443-minimum-time-to-collect-all-apples-in-a-tree) |
+| [2295-replace-elements-in-an-array](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/2301-match-substring-after-replacement) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
@@ -420,6 +422,7 @@
 | ------- |
 | [0054-spiral-matrix](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0054-spiral-matrix) |
 | [0657-robot-return-to-origin](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0657-robot-return-to-origin) |
+| [2295-replace-elements-in-an-array](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/2295-replace-elements-in-an-array) |
 ## String Matching
 |  |
 | ------- |
