@@ -57,6 +57,7 @@
 | [0222-count-complete-tree-nodes](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0222-count-complete-tree-nodes) |
 | [0349-intersection-of-two-arrays](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0350-intersection-of-two-arrays-ii) |
+| [1201-ugly-number-iii](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/1201-ugly-number-iii) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -86,6 +87,7 @@
 | [0204-count-primes](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0204-count-primes) |
 | [0264-ugly-number-ii](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0264-ugly-number-ii) |
 | [0279-perfect-squares](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0279-perfect-squares) |
+| [1201-ugly-number-iii](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/1201-ugly-number-iii) |
 | [1922-count-good-numbers](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/1922-count-good-numbers) |
 | [2600-k-items-with-the-maximum-sum](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/2600-k-items-with-the-maximum-sum) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/3348-smallest-divisible-digit-product-ii) |
@@ -133,6 +135,7 @@
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0204-count-primes) |
+| [1201-ugly-number-iii](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/1201-ugly-number-iii) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Two Pointers
 |  |
@@ -567,4 +570,24 @@
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0347-top-k-frequent-elements) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
