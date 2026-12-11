@@ -143,6 +143,7 @@
 | ------- |
 | [0031-next-permutation](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0042-trapping-rain-water) |
+| [0082-remove-duplicates-from-sorted-list-ii](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0234-palindrome-linked-list](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0234-palindrome-linked-list) |
 | [0295-find-median-from-data-stream](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0295-find-median-from-data-stream) |
 | [0349-intersection-of-two-arrays](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0349-intersection-of-two-arrays) |
@@ -323,6 +324,7 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0023-merge-k-sorted-lists) |
+| [0082-remove-duplicates-from-sorted-list-ii](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0092-reverse-linked-list-ii](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0092-reverse-linked-list-ii) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0206-reverse-linked-list](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0206-reverse-linked-list) |
