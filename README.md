@@ -112,6 +112,7 @@
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3305-count-of-substrings-containing-every-vowel-and-k-consonants-i](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/3305-count-of-substrings-containing-every-vowel-and-k-consonants-i) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/3348-smallest-divisible-digit-product-ii) |
+| [3983-subsequence-after-one-replacement](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/3983-subsequence-after-one-replacement) |
 ## Backtracking
 |  |
 | ------- |
@@ -149,6 +150,7 @@
 | [0917-reverse-only-letters](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0917-reverse-only-letters) |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
+| [3983-subsequence-after-one-replacement](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
