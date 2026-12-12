@@ -307,6 +307,7 @@
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0437-path-sum-iii](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0437-path-sum-iii) |
+| [0501-find-mode-in-binary-search-tree](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0501-find-mode-in-binary-search-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0543-diameter-of-binary-tree) |
 | [0563-binary-tree-tilt](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0563-binary-tree-tilt) |
 | [0572-subtree-of-another-tree](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0572-subtree-of-another-tree) |
@@ -364,6 +365,7 @@
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0437-path-sum-iii](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0437-path-sum-iii) |
+| [0501-find-mode-in-binary-search-tree](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0501-find-mode-in-binary-search-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0543-diameter-of-binary-tree) |
 | [0563-binary-tree-tilt](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0563-binary-tree-tilt) |
 | [0572-subtree-of-another-tree](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0572-subtree-of-another-tree) |
@@ -401,6 +403,7 @@
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0437-path-sum-iii](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0437-path-sum-iii) |
+| [0501-find-mode-in-binary-search-tree](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0501-find-mode-in-binary-search-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0543-diameter-of-binary-tree) |
 | [0563-binary-tree-tilt](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0563-binary-tree-tilt) |
 | [0572-subtree-of-another-tree](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0572-subtree-of-another-tree) |
@@ -489,6 +492,7 @@
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0501-find-mode-in-binary-search-tree](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0501-find-mode-in-binary-search-tree) |
 ## Knapsack Problem
 |  |
 | ------- |
