@@ -95,6 +95,7 @@
 | [1201-ugly-number-iii](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/1201-ugly-number-iii) |
 | [1922-count-good-numbers](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/1922-count-good-numbers) |
 | [2600-k-items-with-the-maximum-sum](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/2600-k-items-with-the-maximum-sum) |
+| [3304-find-the-k-th-character-in-string-game-i](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/3348-smallest-divisible-digit-product-ii) |
 | [3360-stone-removal-game](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/3360-stone-removal-game) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -274,6 +275,7 @@
 | [0473-matchsticks-to-square](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0473-matchsticks-to-square) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [1386-cinema-seat-allocation](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/1386-cinema-seat-allocation) |
+| [3304-find-the-k-th-character-in-string-game-i](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 ## Recursion
 |  |
 | ------- |
@@ -281,6 +283,7 @@
 | [0206-reverse-linked-list](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0234-palindrome-linked-list) |
 | [1922-count-good-numbers](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/1922-count-good-numbers) |
+| [3304-find-the-k-th-character-in-string-game-i](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -457,6 +460,7 @@
 | [0054-spiral-matrix](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0054-spiral-matrix) |
 | [0657-robot-return-to-origin](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0657-robot-return-to-origin) |
 | [2295-replace-elements-in-an-array](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/2295-replace-elements-in-an-array) |
+| [3304-find-the-k-th-character-in-string-game-i](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 | [3360-stone-removal-game](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/3360-stone-removal-game) |
 ## String Matching
 |  |
