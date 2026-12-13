@@ -111,6 +111,7 @@
 | [1143-longest-common-subsequence](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/1143-longest-common-subsequence) |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
+| [1844-replace-all-digits-with-characters](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [2301-match-substring-after-replacement](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/2301-match-substring-after-replacement) |
 | [2496-maximum-value-of-a-string-in-an-array](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/2496-maximum-value-of-a-string-in-an-array) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/3090-maximum-length-substring-with-two-occurrences) |
