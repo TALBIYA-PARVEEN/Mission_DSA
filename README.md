@@ -38,6 +38,7 @@
 | [0494-target-sum](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0494-target-sum) |
 | [0605-can-place-flowers](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0605-can-place-flowers) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0698-partition-to-k-equal-sum-subsets) |
+| [0848-shifting-letters](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0848-shifting-letters) |
 | [0907-sum-of-subarray-minimums](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0907-sum-of-subarray-minimums) |
 | [0994-rotting-oranges](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0994-rotting-oranges) |
 | [1046-last-stone-weight](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/1046-last-stone-weight) |
@@ -107,6 +108,7 @@
 | [0127-word-ladder](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0127-word-ladder) |
 | [0521-longest-uncommon-subsequence-i](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0521-longest-uncommon-subsequence-i) |
 | [0657-robot-return-to-origin](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0657-robot-return-to-origin) |
+| [0848-shifting-letters](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0848-shifting-letters) |
 | [0917-reverse-only-letters](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0917-reverse-only-letters) |
 | [1143-longest-common-subsequence](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/1143-longest-common-subsequence) |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
@@ -613,4 +615,8 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/1201-ugly-number-iii) |
+## Prefix Sum
+|  |
+| ------- |
+| [0848-shifting-letters](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0848-shifting-letters) |
 <!---LeetCode Topics End-->
