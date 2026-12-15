@@ -113,6 +113,7 @@
 | [0127-word-ladder](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0127-word-ladder) |
 | [0521-longest-uncommon-subsequence-i](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0521-longest-uncommon-subsequence-i) |
 | [0657-robot-return-to-origin](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0657-robot-return-to-origin) |
+| [0686-repeated-string-match](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0686-repeated-string-match) |
 | [0848-shifting-letters](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0848-shifting-letters) |
 | [0917-reverse-only-letters](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0917-reverse-only-letters) |
 | [1143-longest-common-subsequence](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/1143-longest-common-subsequence) |
@@ -475,6 +476,7 @@
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0572-subtree-of-another-tree](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0572-subtree-of-another-tree) |
+| [0686-repeated-string-match](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0686-repeated-string-match) |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
 | [2301-match-substring-after-replacement](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/2301-match-substring-after-replacement) |
 ## Hash Function
@@ -636,12 +638,15 @@
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0686-repeated-string-match](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0686-repeated-string-match) |
 ## Knuth–Morris–Pratt Algorithm
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0686-repeated-string-match](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0686-repeated-string-match) |
 ## Boyer–Moore String-Search Algorithm
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0686-repeated-string-match](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0686-repeated-string-match) |
 <!---LeetCode Topics End-->
