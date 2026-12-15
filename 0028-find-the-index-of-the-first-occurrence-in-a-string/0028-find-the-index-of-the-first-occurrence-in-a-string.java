@@ -1,28 +1,28 @@
-class Solution {
-    public int strStr(String haystack, String needle) {
-        if (needle.length() == 0)return 0;
-        int idx=0;
-        boolean flag=false;
-        int cnt=-1;
-        for(int i=0;i<haystack.length();i++){
-            int first=haystack.charAt(i);
-            if(first==needle.charAt(idx)){
-                if(flag==false){
-                    cnt=i;
-                    flag=true;
-                }
-                idx++;
-                if(idx==needle.length())return cnt;
-            }
-            else{
-                if(flag)i=cnt;
-                flag=false;
-                idx=0;
-            }
-        }
-        return -1;
-    }
-}
+// class Solution {
+//     public int strStr(String haystack, String needle) {
+//         if (needle.length() == 0)return 0;
+//         int idx=0;
+//         boolean flag=false;
+//         int cnt=-1;
+//         for(int i=0;i<haystack.length();i++){
+//             int first=haystack.charAt(i);
+//             if(first==needle.charAt(idx)){
+//                 if(flag==false){
+//                     cnt=i;
+//                     flag=true;
+//                 }
+//                 idx++;
+//                 if(idx==needle.length())return cnt;
+//             }
+//             else{
+//                 if(flag)i=cnt;
+//                 flag=false;
+//                 idx=0;
+//             }
+//         }
+//         return -1;
+//     }
+// }
 
 // class Solution {
 //     public int strStr(String haystack, String needle) {
@@ -49,3 +49,21 @@ class Solution {
 //         return -1;
 //     }
 // }
+
+class Solution {
+    public int strStr(String haystack, String needle) {
+        int n = haystack.length();
+        int m = needle.length();
+
+        for (int i = 0; i <= n - m; i++) {
+            int j = 0;
+            while (j < m && haystack.charAt(i + j) == needle.charAt(j)) {
+                j++;
+            }
+            if (j == m) {
+                return i; // All characters matched
+            }
+        }
+        return -1;
+    }
+}
