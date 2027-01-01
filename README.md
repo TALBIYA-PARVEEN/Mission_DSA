@@ -61,6 +61,7 @@
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0004-median-of-two-sorted-arrays) |
 | [0222-count-complete-tree-nodes](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0222-count-complete-tree-nodes) |
+| [0278-first-bad-version](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [1201-ugly-number-iii](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/1201-ugly-number-iii) |
@@ -653,4 +654,8 @@
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0686-repeated-string-match](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0686-repeated-string-match) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/TALBIYA-PARVEEN/Mission_DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
